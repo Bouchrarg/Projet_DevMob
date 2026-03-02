@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Animaux">
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/CardCat"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:tag="chat"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="8dp"
+        app:cardPreventCornerOverlap="true"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintBottom_toTopOf="@+id/CardDog"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.269">
+
+
+        <ImageButton
+            android:id="@+id/Cat2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:onClick="ViewDetail"
+            android:scaleType="center"
+            android:tag="chat"
+            app:srcCompat="@drawable/chat" />
+
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/CardDog"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:layout_marginBottom="160dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:tag="Chien"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="16dp"
+        app:cardPreventCornerOverlap="true"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/CardCat">
+
+        <ImageButton
+            android:id="@+id/dog2"
+            android:layout_width="256dp"
+            android:layout_height="wrap_content"
+            android:onClick="ViewDetail"
+            android:scaleType="center"
+            android:tag="chien"
+            app:srcCompat="@drawable/chien" />
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

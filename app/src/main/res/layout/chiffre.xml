@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Chiffre">
+
+
+
+    <androidx.gridlayout.widget.GridLayout
+        android:id="@+id/Grid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:columnCount="3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/i0"
+            android:layout_width="108dp"
+            android:layout_height="151dp"
+            android:layout_margin="8dp"
+            android:contentDescription="zéro"
+            android:scaleType="centerCrop"
+            android:tag="a0"
+            android:onClick="Voice"
+            app:layout_column="0"
+            app:layout_row="0"
+            app:srcCompat="@drawable/i0" />
+
+        <ImageButton
+            android:id="@+id/i1"
+            android:layout_width="108dp"
+            android:layout_height="151dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Un"
+            android:scaleType="centerCrop"
+            android:tag="a1"
+            android:onClick="Voice"
+            app:layout_column="1"
+            app:layout_row="0"
+            app:srcCompat="@drawable/i1" />
+
+        <ImageButton
+            android:id="@+id/i2"
+            android:layout_width="108dp"
+            android:layout_height="151dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Deux"
+            android:scaleType="centerCrop"
+            android:tag="a2"
+            app:layout_column="2"
+            android:onClick="Voice"
+            app:layout_row="0"
+            app:srcCompat="@drawable/i2" />
+
+        <ImageButton
+            android:id="@+id/i3"
+            android:layout_width="108dp"
+            android:layout_height="151dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Trois"
+            android:scaleType="centerCrop"
+            android:tag="a3"
+            android:onClick="Voice"
+            app:layout_column="0"
+            app:layout_row="1"
+            app:srcCompat="@drawable/i3" />
+
+        <ImageButton
+            android:id="@+id/i4"
+            android:layout_width="108dp"
+            android:layout_height="151dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Quatre"
+            android:scaleType="centerCrop"
+            android:tag="a4"
+            android:onClick="Voice"
+            app:layout_column="1"
+            app:layout_row="1"
+            app:srcCompat="@drawable/i4" />
+
+        <ImageButton
+            android:id="@+id/i5"
+            android:layout_width="108dp"
+            android:layout_height="151dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Cinq"
+            android:scaleType="centerCrop"
+            android:tag="a5"
+            android:onClick="Voice"
+            app:layout_column="2"
+            app:layout_row="1"
+            app:srcCompat="@drawable/i5" />
+
+        <ImageButton
+            android:id="@+id/i6"
+            android:layout_width="108dp"
+            android:layout_height="151dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Six"
+            android:scaleType="centerCrop"
+            android:tag="a6"
+            android:onClick="Voice"
+            app:layout_column="0"
+            app:layout_row="3"
+            app:srcCompat="@drawable/i6" />
+
+        <ImageButton
+            android:id="@+id/i7"
+            android:layout_width="108dp"
+            android:layout_height="151dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Sept"
+            android:scaleType="centerCrop"
+            android:tag="a7"
+            android:onClick="Voice"
+            app:layout_column="1"
+            app:layout_row="3"
+            app:srcCompat="@drawable/i7" />
+
+        <ImageButton
+            android:id="@+id/i8"
+            android:layout_width="108dp"
+            android:layout_height="151dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Huit"
+            android:scaleType="centerCrop"
+            android:tag="a8"
+            android:onClick="Voice"
+            app:layout_column="2"
+            app:layout_row="3"
+            app:srcCompat="@drawable/i8" />
+
+        <ImageButton
+            android:id="@+id/i9"
+            android:layout_width="108dp"
+            android:layout_height="151dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Neuf"
+            android:scaleType="centerCrop"
+            android:tag="a9"
+            android:onClick="Voice"
+            app:layout_column="1"
+            app:layout_row="4"
+            app:srcCompat="@drawable/i9" />
+
+    </androidx.gridlayout.widget.GridLayout>
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Activité 11, partie 2"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
